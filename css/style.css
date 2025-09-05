@@ -1,0 +1,119 @@
+/*
+Theme Name: We Sandbox
+Theme URI: http://underscores.me/
+Author: Automattic
+Author URI: http://automattic.com/
+Description: Hi. I'm a starter theme called <code>_s</code>, or <em>underscores</em>, if you like. I'm a theme meant for hacking so don't use me as a <em>Parent Theme</em>. Instead try turning me into the next, most awesome, WordPress theme out there. That's what I'm here for.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: _s
+Tags:
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+
+_s is based on Underscores http://underscores.me/, (C) 2012-2016 Automattic, Inc.
+Underscores is distributed under the terms of the GNU GPL v2 or later.
+
+Normalizing styles have been helped along thanks to the fine work of
+Nicolas Gallagher and Jonathan Neal http://necolas.github.com/normalize.css/
+*/
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    margin: -32px 0 0;
+    background-image: url(http://static1.squarespace.com/static/56744689c647ad29367d624e/t/5697f71405caa7eb5b85475c/1450734853177/The+Maxim+Party+2016+Pavilion.jpg?format=2500w);
+    background-image: url(http://d.fastcompany.net/multisite_files/fastcompany/imagecache/1280/poster/2013/08/3016517-poster-1280-crowd.jpg);
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    font-family: BlinkMacSystemFont;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+body::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,.4);
+}
+
+.site {
+    position: relative;
+    z-index: 1;
+    padding-top: 38vh;
+    padding-top: calc(38vh - 60px);
+    height: 100vh;
+    /*display: flex;*/
+    /*flex-direction: column;*/
+    /*align-items: center;*/
+    /*align-content: center;*/
+    /*justify-content: center;*/
+    text-align: center;
+}
+
+.site-title {
+	/*width: 100%;*/
+	margin: 0 0 30px;
+	color: #ff5722;
+	font-size: 50px;
+	line-height: 1;
+	text-shadow: 0 0 30px #fff;
+}
+
+.sandbox-link {
+	/*width: 100%;*/
+}
+
+.create-sandbox {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 2px solid #fff;
+    border-radius: 20px;
+    background-color: rgba(255,255,255,.15);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 900;
+    line-height: 18px;
+    letter-spacing: 1.1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all .25s ease;
+}
+
+.create-sandbox:hover {
+	background-color: rgba(255, 255, 255, .3);
+}
+
+.create-sandbox:focus {
+	outline: none;
+}
+
+.create-sandbox[disabled] {
+	border-color: rgba(255, 255, 255, .6);
+	background-color: rgba(255, 255, 255, .2);
+	color: rgba(255, 255, 255, .6);
+	/*opacity: .6;*/
+}
+
+.load-spinner {
+	opacity: 0;
+	position: absolute;
+	left: 50%;
+	bottom: 24vh;
+	bottom: calc(24vh - 24px);
+	margin-left: -31px;
+}
+
+.load-spinner.show {
+	opacity: 1;
+}
